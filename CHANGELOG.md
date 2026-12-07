@@ -2,6 +2,13 @@
 
 # Changelog
 
+## [1.2.0](https://github.com/cds-snc/gcds-fonts/compare/fonts-v1.1.2...fonts-v1.2.0) (2026-12-07)
+
+
+### :rocket: New Features
+
+* Update Lato + Noto Sans font files ([#100](https://github.com/cds-snc/gcds-fonts/issues/100)) ([ec68bac](https://github.com/cds-snc/gcds-fonts/commit/ec68bacea0dd6c4f7bdbb809947fbc82728b0005))
+
 ## [1.1.2](https://github.com/cds-snc/gcds-fonts/compare/fonts-v1.1.1...fonts-v1.1.2) 
 
 Released on: 2026-06-22
